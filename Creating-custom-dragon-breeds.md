@@ -109,6 +109,8 @@ Explanation of the different values:
 - `taming_items`: A list of items that can be used to tame the dragon
 - `breeding_items`: A list of items that can be used to breed the dragon
 
+*All of the values are optional so only include those you want to use*
+
 ### Riding position
 If you are using a custom model for the dragon breed, the riding position of the player can be changed by adding a new bone to the model called `rider`
 
