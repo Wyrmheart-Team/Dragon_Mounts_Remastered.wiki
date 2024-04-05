@@ -111,9 +111,6 @@ Explanation of the different values:
 
 *All of the values are optional so only include those you want to use*
 
-### Riding position
-If you are using a custom model for the dragon breed, the riding position of the player can be changed by adding a new bone to the model called `rider`
-
 ### Crafting recipes
 
 If you want to add a crafting recipe for a dragon egg with a specific breed you can add recipe files here:
@@ -192,7 +189,6 @@ The folder(s) in `textures/entity/dragon/` has to be the same name as the breed 
 The 3 textures added for each dragon is the `body.png` file which is the default texture that is always shown, the `glow.png` is optional but is rendered ontop of the base texture with a glow in the dark effect. 
 Finally the `saddle.png` is only drawn when the dragon is tamed and has a saddle and will render ontop of the other two layers.
 
-
 ### Translation
 The language file is added through the texture pack and uses the minecraft naming format so the name of the file corresponds to the language. So the default file is the following `lang/en_us.json`
 
@@ -203,3 +199,5 @@ The contents of the file is as follows:
   "item.dmr.dragon_spawn_egg.water": "Water Dragon Spawn Egg",
   "block.dmr.dragon_egg.water": "Water Dragon Egg",
 ```
+### Riding position
+If you are using a custom model for the dragon breed, the riding position of the player can be changed by adding a new bone to the model called `rider`
