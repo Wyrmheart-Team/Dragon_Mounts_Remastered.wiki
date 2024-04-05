@@ -19,6 +19,7 @@
 | Icon  | Name | Description |
 | --- | --- | --- |
 |<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/1.20.4/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Quick Flight|The dragon has increased flight speed|
+
 **Egg sources**
 | Loot table | Chance |
 | --- | --- |
@@ -32,6 +33,7 @@
 | --- | --- | --- |
 |<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/1.20.4/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Gem Guard|The dragon and its owner has a chance to deflect incoming projectiles|
 |<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/1.20.4/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Crystal Harmony|The dragon and its owner has a chance to block incoming damage|
+
 **Egg sources**
 | Loot table | Chance |
 | --- | --- |
@@ -45,6 +47,7 @@
 | --- | --- | --- |
 |<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/1.20.4/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Ender Cloak|When near the dragon you will not anger endermen|
 |<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/1.20.4/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Void Walker|When near the dragon you will not be hurt by fall damage|
+
 **Egg sources**
 | Loot table | Chance |
 | --- | --- |
@@ -58,6 +61,7 @@
 | --- | --- | --- |
 |<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/1.20.4/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Ember Aura|Any hostiles near the dragon are set on fire|
 |<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/1.20.4/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Fire Proof|When near the dragon you are immune to fire damage|
+
 **Egg sources**
 | Loot table | Chance |
 | --- | --- |
@@ -71,6 +75,7 @@
 | --- | --- | --- |
 |<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/1.20.4/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Nature's Blessing|When the dragon is near flowers and plants, it will grant itself and its owner regeneration|
 |<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/1.20.4/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Camouflage|Hostiles will have a shorter range for detecting the dragon and its nearby owner|
+
 **Egg sources**
 | Loot table | Chance |
 | --- | --- |
@@ -83,6 +88,7 @@
 | Icon  | Name | Description |
 | --- | --- | --- |
 |<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/1.20.4/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Etheral Harmony|The dragon and its rider will not be targeted by undead|
+
 **Egg sources**
 | Loot table | Chance |
 | --- | --- |
@@ -96,6 +102,7 @@
 | --- | --- | --- |
 |<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/1.20.4/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Frost Walker|The dragon will freeze water when walking|
 |<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/1.20.4/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Frost Aura|Any hostiles near the dragon are given slowness|
+
 **Egg sources**
 | Loot table | Chance |
 | --- | --- |
@@ -109,6 +116,7 @@
 | --- | --- | --- |
 |<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/1.20.4/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Floral Trail|The dragon will leave a trail of plants and flowers when walking|
 |<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/1.20.4/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Nature's Blessing|When the dragon is near flowers and plants, it will grant itself and its owner regeneration|
+
 **Egg sources**
 | Loot table | Chance |
 | --- | --- |
@@ -125,6 +133,7 @@
 | --- | --- | --- |
 |<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/1.20.4/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Infernal Pact|The dragon and its owner will not be targeted by hostiles in the nether|
 |<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/1.20.4/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Fire Proof|When near the dragon you are immune to fire damage|
+
 **Egg sources**
 | Loot table | Chance |
 | --- | --- |
@@ -138,6 +147,7 @@
 | Icon  | Name | Description |
 | --- | --- | --- |
 |<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/1.20.4/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Echo Sense|When near the dragon you will be able to see hostiles through walls|
+
 **Egg sources**
 | Loot table | Chance |
 | --- | --- |
@@ -151,6 +161,7 @@
 | --- | --- | --- |
 |<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/1.20.4/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Aquatic Grace|When riding the dragon in water, you will be given night vision|
 |<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/1.20.4/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Swift Swim|The dragon and its owner will be given Dolphin's Grace|
+
 **Egg sources**
 | Loot table | Chance |
 | --- | --- |
