@@ -195,9 +195,11 @@ The language file is added through the texture pack and uses the minecraft namin
 The contents of the file is as follows:
 
 ```json
+{
   "dmr.dragon_breed.water": "Water Dragon",
   "item.dmr.dragon_spawn_egg.water": "Water Dragon Spawn Egg",
-  "block.dmr.dragon_egg.water": "Water Dragon Egg",
+  "block.dmr.dragon_egg.water": "Water Dragon Egg"
+}
 ```
 ### Riding position
 If you are using a custom model for the dragon breed, the riding position of the player can be changed by adding a new bone to the model called `rider`
