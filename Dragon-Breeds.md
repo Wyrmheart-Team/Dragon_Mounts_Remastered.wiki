@@ -18,7 +18,7 @@
 **Abilities**
 | Icon  | Name | Description |
 | --- | --- | --- |
-|<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/master/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Quick Flight|The dragon has increased flight speed|
+|<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/master/src/main/resources/assets/dmr/textures/gui/ability_icons/quick_flight.png" width="50" height="50"/>|Quick Flight|The dragon has increased flight speed|
 
 **Egg sources**
 | Loot table | Chance |
@@ -31,8 +31,8 @@
 **Abilities**
 | Icon  | Name | Description |
 | --- | --- | --- |
-|<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/master/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Gem Guard|The dragon and its owner has a chance to deflect incoming projectiles|
-|<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/master/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Crystal Harmony|The dragon and its owner has a chance to block incoming damage|
+|<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/master/src/main/resources/assets/dmr/textures/gui/ability_icons/gem_guard.png" width="50" height="50"/>|Gem Guard|The dragon and its owner has a chance to deflect incoming projectiles|
+|<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/master/src/main/resources/assets/dmr/textures/gui/ability_icons/crystal_harmony.png" width="50" height="50"/>|Crystal Harmony|The dragon and its owner has a chance to block incoming damage|
 
 **Egg sources**
 | Loot table | Chance |
@@ -45,7 +45,7 @@
 **Abilities**
 | Icon  | Name | Description |
 | --- | --- | --- |
-|<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/master/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Ender Cloak|When near the dragon you will not anger endermen|
+|<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/master/src/main/resources/assets/dmr/textures/gui/ability_icons/ender_cloak.png" width="50" height="50"/>|Ender Cloak|When near the dragon you will not anger endermen|
 |<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/master/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Void Walker|When near the dragon you will not be hurt by fall damage|
 
 **Egg sources**
@@ -59,8 +59,8 @@
 **Abilities**
 | Icon  | Name | Description |
 | --- | --- | --- |
-|<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/master/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Ember Aura|Any hostiles near the dragon are set on fire|
-|<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/master/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Fire Proof|When near the dragon you are immune to fire damage|
+|<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/master/src/main/resources/assets/dmr/textures/gui/ability_icons/ember_aura.png" width="50" height="50"/>|Ember Aura|Any hostiles near the dragon are set on fire|
+|<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/master/src/main/resources/assets/dmr/textures/gui/ability_icons/fire_proof.png" width="50" height="50"/>|Fire Proof|When near the dragon you are immune to fire damage|
 
 **Egg sources**
 | Loot table | Chance |
@@ -74,7 +74,7 @@
 | Icon  | Name | Description |
 | --- | --- | --- |
 |<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/master/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Nature's Blessing|When the dragon is near flowers and plants, it will grant itself and its owner regeneration|
-|<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/master/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Camouflage|Hostiles will have a shorter range for detecting the dragon and its nearby owner|
+|<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/master/src/main/resources/assets/dmr/textures/gui/ability_icons/camouflage.png" width="50" height="50"/>|Camouflage|Hostiles will have a shorter range for detecting the dragon and its nearby owner|
 
 **Egg sources**
 | Loot table | Chance |
@@ -132,7 +132,7 @@
 | Icon  | Name | Description |
 | --- | --- | --- |
 |<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/master/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Infernal Pact|The dragon and its owner will not be targeted by hostiles in the nether|
-|<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/master/src/main/resources/assets/dmr/textures/gui/ability_icons/missing.png" width="50" height="50"/>|Fire Proof|When near the dragon you are immune to fire damage|
+|<img src="https://raw.githubusercontent.com/Wyrmheart-Team/Dragon_Mounts_Remastered/master/src/main/resources/assets/dmr/textures/gui/ability_icons/fire_proof.png" width="50" height="50"/>|Fire Proof|When near the dragon you are immune to fire damage|
 
 **Egg sources**
 | Loot table | Chance |
