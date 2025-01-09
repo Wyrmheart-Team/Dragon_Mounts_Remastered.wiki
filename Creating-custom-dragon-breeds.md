@@ -1,5 +1,11 @@
 DMR allows creating custom dragon breeds with even support for custom models and animations.
 
+
+> **To make the process of making custom breeds easier, there has been made a basic website to do the work for you, it can be found [Here](https://wyrmheart-team.github.io/dmr/)**
+> > For now the website does not allow creating crafting recipes and support for variants is not yet implemented.
+
+
+
 To add custom breeds you need to create a DataPack for adding the actual breed, its stats, and for adding stuff like recipes. To add the textures, models and sounds you need to make a Texture pack.
 
 If you are playing on a server the Datapack only has to be installed on the server itself, and it is installed by going into the world save folder and adding the datapack folder into `datapacks`.
@@ -143,7 +149,7 @@ Here is an example recipe file for adding a recipe that takes 9 eggs to make a w
   ],
   "result": {
     "item": "dmr:dragon_egg",
-     "components": {
+    "components": {
       "dmr:dragon_breed": "water"
     }
   }
@@ -168,7 +174,7 @@ To add crafting recipes for the armor its the same format as for the egg but it 
   ],
   "result": {
     "item": "dmr:dragon_armor",
-     "components": {
+    "components": {
       "dmr:armor_type": "iron"
     }
   }
