@@ -34,7 +34,7 @@ The `pack.mcmeta` is the vanilla minecraft datapack file which has the following
 ```
 
 ### Breeds
-In the `breeds` folder you can add one or more json files for adding different dragon breeds. 
+In the `breeds` folder you can add one or more json files for adding different dragon breeds.
 
 The following is a example of a breed file:
 
@@ -90,7 +90,7 @@ The following is a example of a breed file:
 }
 ```
 Explanation of the different values:
- - `accessories`: This is a list of parts on the model which will be hidden unless the specific breed using the model contains it in this list.
+- `accessories`: This is a list of parts on the model which will be hidden unless the specific breed using the model contains it in this list.
 - `abilities`: Which abilities the dragon should have, data packs can **not** currently add new abilities but you can pick out of any of the existing abilities from other dragon breeds
 - `attributes`: This is minecraft entity attributes for this breed, for example used to give Aether dragon higher flying speed, or end dragon more health. This is one way to semi add new abilities
 - `habitats`: This is a list of criteria which is used for calculating the best fitting habitat for a dragon breed, this is used for randomizing the breeding offspring, where the best fitting dragon breed in the current enviorment/biome is added as a possible outcome to any breeding if the config is enabled.
@@ -98,7 +98,7 @@ Explanation of the different values:
 - `hatch_particles`: The particle effect that should be used on the egg while it is hatching
 - `primary_color` & `secondary_color`: The colors used for the spawn egg of the dragon breed. This does **not** change the actual egg color or the color of the dragon, **only** the creative mode spawn egg
 - `ambient_sound`: The sound effect the dragon should use when idle
-- `growth_time`: The amount of time in seconds it should take for the dragon to fully grow from a baby to an adult. 
+- `growth_time`: The amount of time in seconds it should take for the dragon to fully grow from a baby to an adult.
 - `hatch_time`: The amount of time in seconds it takes for an egg of this breed to hatch
 - `animation_location`: Which geckolib animation file should be used for this breed, the animation file requires having the same animation names as the default animations, look [here](https://github.com/Wyrmheart-Team/Dragon_Mounts_Remastered/blob/1.20.4/src/main/resources/assets/dmr/animations/dragon.animation.json) for the default animations. A texture pack is required for adding new animation files
 - `model_location`: Which geckolib model file should be used for this breed. A texture pack is required for adding new model files
@@ -120,7 +120,7 @@ datapack/
 ├─ pack.mcmeta
 ├─ data/
 │  ├─ dmr/
-│  │  ├─ recipes/
+│  │  ├─ recipe/
 │  │  │  │  ├─ egg_recipe.json
 ```
 *(The file name in the recipes folder does not matter and can be anything aslong as its in snake case)*
@@ -143,7 +143,34 @@ Here is an example recipe file for adding a recipe that takes 9 eggs to make a w
   ],
   "result": {
     "item": "dmr:dragon_egg",
-    "nbt": "{breed:\"water\"}"
+     "components": {
+      "dmr:dragon_breed": "water"
+    }
+  }
+}
+```
+
+To add crafting recipes for the armor its the same format as for the egg but it uses the component "dmr:armor_type" instead.
+
+```json
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": {
+      "item": "minecraft:iron_block"
+    }
+  },
+  "pattern": [
+    "XXX",
+    "XXX",
+    "XXX"
+  ],
+  "result": {
+    "item": "dmr:dragon_armor",
+     "components": {
+      "dmr:armor_type": "iron"
+    }
   }
 }
 ```
@@ -186,7 +213,7 @@ The animations and model folder names and file name is just the same name as you
 The folder(s) in `textures/entity/dragon/` has to be the same name as the breed file (excluding the .json part) you added in the data pack.
 
 ### Textures
-The 3 textures added for each dragon is the `body.png` file which is the default texture that is always shown, the `glow.png` is optional but is rendered ontop of the base texture with a glow in the dark effect. 
+The 3 textures added for each dragon is the `body.png` file which is the default texture that is always shown, the `glow.png` is optional but is rendered ontop of the base texture with a glow in the dark effect.
 Finally the `saddle.png` is only drawn when the dragon is tamed and has a saddle and will render ontop of the other two layers.
 
 ### Translation
