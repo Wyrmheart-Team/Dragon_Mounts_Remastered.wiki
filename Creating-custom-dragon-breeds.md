@@ -104,8 +104,8 @@ Explanation of the different values:
 - `hatch_particles`: The particle effect that should be used on the egg while it is hatching
 - `primary_color` & `secondary_color`: The colors used for the spawn egg of the dragon breed. This does **not** change the actual egg color or the color of the dragon, **only** the creative mode spawn egg
 - `ambient_sound`: The sound effect the dragon should use when idle
-- `growth_time`: The amount of time in ticks it should take for the dragon to fully grow from a baby to an adult.
-- `hatch_time`: The amount of time in ticks it takes for an egg of this breed to hatch
+- `growth_time`: The amount of time in seconds it should take for the dragon to fully grow from a baby to an adult.
+- `hatch_time`: The amount of time in seconds it takes for an egg of this breed to hatch
 - `animation_location`: Which geckolib animation file should be used for this breed, the animation file requires having the same animation names as the default animations, look [here](https://github.com/Wyrmheart-Team/Dragon_Mounts_Remastered/blob/1.20.4/src/main/resources/assets/dmr/animations/dragon.animation.json) for the default animations. A texture pack is required for adding new animation files
 - `model_location`: Which geckolib model file should be used for this breed. A texture pack is required for adding new model files
 - `loot_tables`: A list of minecraft loot tables which should spawn dragon eggs of this breed, the `table` value can be any loot table in the game from chest and structure spawns to mob or block drops. The `chance` field is the chance of the egg spawning and goes from 0 (0% to spawn) to 1 (100% chance to spawn), the `min` and `max` values decide how many of the item can spawn when it spawns.
