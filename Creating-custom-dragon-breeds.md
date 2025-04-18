@@ -2,7 +2,6 @@ DMR allows creating custom dragon breeds with even support for custom models and
 
 
 > **To make the process of making custom breeds easier, there has been made a basic website to do the work for you, it can be found [Here](https://wyrmheart.com/dmr/datapacks)**
-> > For now the website does not allow creating crafting recipes and support for variants is not yet implemented.
 
 
 
